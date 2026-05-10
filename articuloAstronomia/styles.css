@@ -1,0 +1,142 @@
+body {
+  background-color: #1A1A1A;
+  color: white;
+  font-family:sans-serif;
+  margin: 15%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  justify-items: center;
+}
+
+
+
+nav h2{
+    color: #9252FF;
+    font-size: 24px;
+    font-weight: 600;
+    font-family: "Cossette Texte", sans-serif;
+}
+
+#navColor{
+    background-color: rgb(42, 24, 61);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    width: 100%;
+
+}
+
+#navColor button{
+   margin-left: auto;
+   margin-right: 2%;
+   background-color: #9252FF;
+   color: white;
+   width: 20%;
+}
+
+
+#logoNav{
+    padding: 1%;
+    margin:  2%;
+}
+
+#headerTitulo{ /*Mi idea acá era ponerlo sobre la imagen del header,pero no se pudo*/
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+#imgsEHS{
+    display: flex;
+    justify-content: space-between;
+    padding: 5%;
+    margin: 5% 5% 20% 5%;
+}
+
+#imgsJWST{
+    display: flex;
+    justify-content: space-around;
+    padding: 2%;
+    margin: 5% 5% 20% 5%;
+}
+
+#imgVR{
+    display: flex;
+    justify-content: center;
+    padding: 2%;
+    margin: 5% 5% 20% 5%;
+}
+
+
+#intro{
+    font-size: 15px;
+    font-weight: 200;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    padding: 6%;
+    margin: 6%;
+}
+
+.titulos{
+    color: #9252FF;
+    font-weight: 900;
+    font-size: 30px;
+    text-align: center;
+    background-color: rgb(42, 24, 61);
+    border-radius: 10px;
+    padding: 5%;
+    font-family: "Roboto Slab", sans-serif;
+
+}
+
+.texto{
+    font-weight: 300;
+    font-size: 20px;
+    text-align: center;
+    font-family: "Rubik", sans-serif;
+}
+
+#footerColor{
+    background-color: rgb(42, 24, 61);
+    width: 100%;
+}
+
+#footerTitulo{
+    color: #9252FF;
+    font-size: 24px;
+    font-weight: 600;
+    padding: 10px;
+    margin: 5px;
+    font-family: "Cossette Texte", "Roboto Slab",sans-serif;
+}
+
+#footerP{
+    color: #9252FF;
+    font-size: 19px;
+    font-weight: 500;
+    padding: 10px;
+    margin: 5px;
+    font-family: "Cossette Texte", "Roboto Slab",sans-serif;
+}
+
+.footerLogo{
+    padding: 5px 5px 5px 10px;
+    margin: 5px 10px 5px 10px;
+}
+
+@media (max-width: 992px) {
+    body {
+        margin: 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        margin: 0%;
+    }
+    p{
+        line-height: 130%;
+    }
+}
